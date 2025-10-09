@@ -290,7 +290,7 @@
     display: grid;
     grid-template-columns: 334px 1fr;
 
-    padding: 35px 0 0 47px;
+    padding: 35px 24px 0 47px;
 
     min-height: 595px;
 }
