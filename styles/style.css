@@ -39,7 +39,7 @@
     text-underline-offset: 3.5px;
 }
 
-.header__menu-link:first-child {
+.header__menu-link:first-of-type {
     text-decoration: none;
 }
 
@@ -282,4 +282,66 @@
     font-size: 20px;
     line-height: 120%;
     letter-spacing: 0;
+}
+
+/* about */
+
+.main__about {
+    display: grid;
+    grid-template-columns: 334px 1fr;
+
+    padding: 35px 0 0 47px;
+
+    min-height: 595px;
+}
+
+.main__about-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 240px;
+    height: 240px;
+
+    background-color: black;
+    border-radius: 360px;
+}
+
+.main__about-logo-image {
+    width: 136px;
+    height: 102px;
+}
+
+.main__about-content {
+    display: flex;
+    flex-direction: column;
+}
+
+.main__about-content-title {
+    flex: 1;
+
+    display: flex;
+    align-items: center;
+
+    max-height: 240px;
+
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 100%;
+    letter-spacing: 0;
+    text-transform: uppercase;
+
+}
+
+.main__about-content-text {
+    padding: 0 5px 0 0;
+
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 24px;
+    letter-spacing: 0;
+}
+
+.main__about-content-text:first-of-type {
+    margin: 8px 0 24px 0;
 }
