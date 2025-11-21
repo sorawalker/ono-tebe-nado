@@ -1,1 +1,1 @@
-https://github.com/sorawalker/ono-tebe-nado
+https://github.com/sorawalker/ono-tebe-nado-ad
